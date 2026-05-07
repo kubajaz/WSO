@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520">
+<rect width="100%" height="100%" fill="white"/>
+<text x="450.0" y="36" text-anchor="middle" font-family="Arial" font-size="22">Zuzycie energii na kolejnych runach (RR vs EATA)</text>
+<line x1="90" y1="70" x2="90" y2="430" stroke="black" />
+<line x1="90" y1="430" x2="860" y2="430" stroke="black" />
+<line x1="85" y1="430.0" x2="90" y2="430.0" stroke="black" />
+<text x="80" y="434.0" text-anchor="end" font-family="Arial" font-size="12">0.00</text>
+<line x1="90" y1="430.0" x2="860" y2="430.0" stroke="#e6e6e6" />
+<line x1="85" y1="358.0" x2="90" y2="358.0" stroke="black" />
+<text x="80" y="362.0" text-anchor="end" font-family="Arial" font-size="12">0.52</text>
+<line x1="90" y1="358.0" x2="860" y2="358.0" stroke="#e6e6e6" />
+<line x1="85" y1="286.0" x2="90" y2="286.0" stroke="black" />
+<text x="80" y="290.0" text-anchor="end" font-family="Arial" font-size="12">1.04</text>
+<line x1="90" y1="286.0" x2="860" y2="286.0" stroke="#e6e6e6" />
+<line x1="85" y1="214.0" x2="90" y2="214.0" stroke="black" />
+<text x="80" y="218.0" text-anchor="end" font-family="Arial" font-size="12">1.57</text>
+<line x1="90" y1="214.0" x2="860" y2="214.0" stroke="#e6e6e6" />
+<line x1="85" y1="142.0" x2="90" y2="142.0" stroke="black" />
+<text x="80" y="146.0" text-anchor="end" font-family="Arial" font-size="12">2.09</text>
+<line x1="90" y1="142.0" x2="860" y2="142.0" stroke="#e6e6e6" />
+<line x1="85" y1="70.0" x2="90" y2="70.0" stroke="black" />
+<text x="80" y="74.0" text-anchor="end" font-family="Arial" font-size="12">2.61</text>
+<line x1="90" y1="70.0" x2="860" y2="70.0" stroke="#e6e6e6" />
+<rect x="99.625" y="111.58599888535633" width="23.52777777777778" height="318.41400111464367" fill="#2E86AB" />
+<text x="111.38888888888889" y="103.58599888535633" text-anchor="middle" font-family="Arial" font-size="12">2.307</text>
+<text x="111.38888888888889" y="454" text-anchor="middle" font-family="Arial" font-size="12">RR 1</text>
+<rect x="142.40277777777777" y="142.7992423060412" width="23.52777777777778" height="287.2007576939588" fill="#E07A5F" />
+<text x="154.16666666666666" y="134.7992423060412" text-anchor="middle" font-family="Arial" font-size="12">2.081</text>
+<text x="154.16666666666666" y="454" text-anchor="middle" font-family="Arial" font-size="12">EATA 1</text>
+<rect x="185.18055555555554" y="136.4007827193886" width="23.52777777777778" height="293.5992172806114" fill="#5C946E" />
+<text x="196.94444444444443" y="128.4007827193886" text-anchor="middle" font-family="Arial" font-size="12">2.127</text>
+<text x="196.94444444444443" y="454" text-anchor="middle" font-family="Arial" font-size="12">RR 2</text>
+<rect x="227.95833333333334" y="153.3246896950202" width="23.52777777777778" height="276.6753103049798" fill="#9A6FB0" />
+<text x="239.72222222222223" y="145.3246896950202" text-anchor="middle" font-family="Arial" font-size="12">2.005</text>
+<text x="239.72222222222223" y="454" text-anchor="middle" font-family="Arial" font-size="12">EATA 2</text>
+<rect x="270.7361111111111" y="130.9856293155736" width="23.52777777777778" height="299.0143706844264" fill="#F2CC8F" />
+<text x="282.5" y="122.98562931557359" text-anchor="middle" font-family="Arial" font-size="12">2.167</text>
+<text x="282.5" y="454" text-anchor="middle" font-family="Arial" font-size="12">RR 3</text>
+<rect x="313.5138888888889" y="154.8039962176639" width="23.52777777777778" height="275.1960037823361" fill="#8D99AE" />
+<text x="325.2777777777778" y="146.8039962176639" text-anchor="middle" font-family="Arial" font-size="12">1.994</text>
+<text x="325.2777777777778" y="454" text-anchor="middle" font-family="Arial" font-size="12">EATA 3</text>
+<rect x="356.2916666666667" y="109.47806644512309" width="23.52777777777778" height="320.5219335548769" fill="#2E86AB" />
+<text x="368.0555555555556" y="101.47806644512309" text-anchor="middle" font-family="Arial" font-size="12">2.322</text>
+<text x="368.0555555555556" y="454" text-anchor="middle" font-family="Arial" font-size="12">RR 4</text>
+<rect x="399.06944444444446" y="139.48815712167072" width="23.52777777777778" height="290.5118428783293" fill="#E07A5F" />
+<text x="410.83333333333337" y="131.48815712167072" text-anchor="middle" font-family="Arial" font-size="12">2.105</text>
+<text x="410.83333333333337" y="454" text-anchor="middle" font-family="Arial" font-size="12">EATA 4</text>
+<rect x="441.84722222222223" y="121.76132026930247" width="23.52777777777778" height="308.2386797306975" fill="#5C946E" />
+<text x="453.61111111111114" y="113.76132026930247" text-anchor="middle" font-family="Arial" font-size="12">2.233</text>
+<text x="453.61111111111114" y="454" text-anchor="middle" font-family="Arial" font-size="12">RR 5</text>
+<rect x="484.625" y="138.1623153674924" width="23.52777777777778" height="291.8376846325076" fill="#9A6FB0" />
+<text x="496.3888888888889" y="130.1623153674924" text-anchor="middle" font-family="Arial" font-size="12">2.115</text>
+<text x="496.3888888888889" y="454" text-anchor="middle" font-family="Arial" font-size="12">EATA 5</text>
+<rect x="527.4027777777778" y="102.72727272727275" width="23.52777777777778" height="327.27272727272725" fill="#F2CC8F" />
+<text x="539.1666666666667" y="94.72727272727275" text-anchor="middle" font-family="Arial" font-size="12">2.371</text>
+<text x="539.1666666666667" y="454" text-anchor="middle" font-family="Arial" font-size="12">RR 6</text>
+<rect x="570.1805555555555" y="138.18412061337148" width="23.52777777777778" height="291.8158793866285" fill="#8D99AE" />
+<text x="581.9444444444445" y="130.18412061337148" text-anchor="middle" font-family="Arial" font-size="12">2.114</text>
+<text x="581.9444444444445" y="454" text-anchor="middle" font-family="Arial" font-size="12">EATA 6</text>
+<rect x="612.9583333333334" y="150.8659412103276" width="23.52777777777778" height="279.1340587896724" fill="#2E86AB" />
+<text x="624.7222222222223" y="142.8659412103276" text-anchor="middle" font-family="Arial" font-size="12">2.023</text>
+<text x="624.7222222222223" y="454" text-anchor="middle" font-family="Arial" font-size="12">RR 7</text>
+<rect x="655.7361111111111" y="183.20588100668778" width="23.52777777777778" height="246.79411899331222" fill="#E07A5F" />
+<text x="667.5" y="175.20588100668778" text-anchor="middle" font-family="Arial" font-size="12">1.788</text>
+<text x="667.5" y="454" text-anchor="middle" font-family="Arial" font-size="12">EATA 7</text>
+<rect x="698.5138888888889" y="138.37912575531521" width="23.52777777777778" height="291.6208742446848" fill="#5C946E" />
+<text x="710.2777777777778" y="130.37912575531521" text-anchor="middle" font-family="Arial" font-size="12">2.113</text>
+<text x="710.2777777777778" y="454" text-anchor="middle" font-family="Arial" font-size="12">RR 8</text>
+<rect x="741.2916666666666" y="174.89118193249834" width="23.52777777777778" height="255.10881806750166" fill="#9A6FB0" />
+<text x="753.0555555555555" y="166.89118193249834" text-anchor="middle" font-family="Arial" font-size="12">1.849</text>
+<text x="753.0555555555555" y="454" text-anchor="middle" font-family="Arial" font-size="12">EATA 8</text>
+<rect x="784.0694444444445" y="116.83250665332179" width="23.52777777777778" height="313.1674933466782" fill="#F2CC8F" />
+<text x="795.8333333333334" y="108.83250665332179" text-anchor="middle" font-family="Arial" font-size="12">2.269</text>
+<text x="795.8333333333334" y="454" text-anchor="middle" font-family="Arial" font-size="12">RR 9</text>
+<rect x="826.8472222222223" y="175.96101905942564" width="23.52777777777778" height="254.03898094057436" fill="#8D99AE" />
+<text x="838.6111111111112" y="167.96101905942564" text-anchor="middle" font-family="Arial" font-size="12">1.841</text>
+<text x="838.6111111111112" y="454" text-anchor="middle" font-family="Arial" font-size="12">EATA 9</text>
+<text x="16" y="250.0" transform="rotate(-90,16,250.0)" text-anchor="middle" font-family="Arial" font-size="13">Energia [kWh]</text>
+</svg>
